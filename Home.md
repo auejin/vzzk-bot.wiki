@@ -6,6 +6,8 @@
 
 VZZK은 [치지직](https://chzzk.naver.com/) 스트리머 여러분을 위해 만든 초강력 방송 도우미예요! 채팅 봇부터 방송 도구까지 다양한 기능을 한 번에 쓸 수 있답니다.
 
+  > **[VZZK을 처음 사용하시나요? 여기에서 쉽게 시작하실 수 있답니다!](https://github.com/auejin/vzzk-bot/wiki/VZZK-%EC%B2%AB-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)**
+
 ## 어떻게 받나요? 💻
 
 여러분의 컴퓨터에 맞는 버전을 골라 다운로드 하세요:
@@ -13,8 +15,6 @@ VZZK은 [치지직](https://chzzk.naver.com/) 스트리머 여러분을 위해 �
 - [맥OS 버전](https://github.com/auejin/vzzk-bot/releases/latest/download/Vzzk_Mac.app.tar.gz)
 - [리눅스 버전](https://github.com/auejin/vzzk-bot/releases/latest/download/Vzzk_Ubuntu.AppImage.tar.gz)
 
-> [!TIP]
-> **[VZZK을 처음 사용하시나요? 이곳을 먼저 클릭해주세요!](https://github.com/auejin/vzzk-bot/wiki/VZZK-%EC%B2%AB-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)**
 
 ## VZZK으로 뭘 할 수 있나요? 🎮
 
