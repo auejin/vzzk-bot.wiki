@@ -1,7 +1,7 @@
 ## VZZK 사용 설명서
 
 - [Home](https://github.com/auejin/vzzk-bot/wiki/Home)
-- **VZZK 첫 사용 방법**
+- [**VZZK 첫 사용 방법**](https://github.com/auejin/vzzk-bot/wiki/VZZK-%EC%B2%AB-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
 
 ### 방송 도구
 
