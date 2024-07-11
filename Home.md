@@ -18,14 +18,14 @@ VZZK은 [치지직](https://chzzk.naver.com/) 스트리머 여러분을 위해 �
 1. **실시간 소통**: 방송에 봇 계정을 초대할 필요가 없어요! VZZK은 여러분의 치지직 계정으로 시청자와 소통합니다. 커스텀 이모티콘도 자유롭게 쓰세요!
 
 2. **방송 도구**: 시청자의 적극적인 방송 참여를 유도하는 여러 도구가 있어요!
-   - 투표? OK! 
-   - 시청자 추첨? OK! 
+   - [투표](https://github.com/auejin/vzzk-bot/wiki/%ED%88%AC%ED%91%9C)? OK! 
+   - [시청자 추첨](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8)? OK! 
    - 투표 1등을 뽑은 시청자들을 랜덤 추첨? 당연히 OK!
    - OBS로 창 화면을 공유하면 실시간으로 결과를 보여줄 수 있답니다! 
 
 3. **플러그인**: 트위치 시절에 쓰던 포인트 보상을 그대로 재현할 수 있어요!
-   - **SR봇**: 시청자들이 채팅으로 음악을 신청하고 제어할 수 있어요. DJ가 된 것 같은 기분!
-   - **TITS**: 버튜버 여러분! 시청자들이 채팅으로 여러분에게 아이템을 던질 수 있어요!
+   - **[SR봇](https://github.com/auejin/vzzk-bot/wiki/SR%EB%B4%87-%E2%80%90-%EB%B0%A9%EC%86%A1-%EC%9D%8C%EC%95%85-%EC%B6%94%EC%B2%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)**: 시청자들이 채팅으로 음악을 신청하고 제어할 수 있어요. DJ가 된 것 같은 기분!
+   - **[TITS](https://github.com/auejin/vzzk-bot/wiki/TITS-%E2%80%90-%EB%B2%84%ED%8A%9C%EB%B2%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%BC%EA%B1%B4-%EB%8D%98%EC%A7%80%EA%B8%B0-%EB%A6%AC%EC%95%A1%EC%85%98-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)**: 버튜버 여러분! 시청자들이 채팅으로 여러분에게 아이템을 던질 수 있어요!
    - 더 많은 플러그인들이 계속 나오고 있으니 기대해주세요!
 
 ## 나도 VZZK 개발에 참여하고 싶어요! 🛠️
