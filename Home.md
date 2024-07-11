@@ -1,1 +1,35 @@
-Welcome to the vzzk-bot wiki!
+# VZZK (버지직) 사용 설명서 📚
+
+안녕하세요, VZZK을 찾아주셔서 감사합니다! 🙌
+
+## VZZK이 뭐예요? 🤔
+
+VZZK은 [치지직](https://chzzk.naver.com/) 스트리머 여러분을 위해 만든 초강력 방송 도우미예요! 채팅 봇부터 방송 도구까지 다양한 기능을 한 번에 쓸 수 있답니다.
+
+## 어떻게 받나요? 💻
+
+여러분의 컴퓨터에 맞는 버전을 골라 다운로드 하세요:
+- [윈도우 버전](https://github.com/auejin/vzzk-bot/releases/latest/download/Vzzk_Windows.msi.zip)
+- [맥OS 버전](https://github.com/auejin/vzzk-bot/releases/latest/download/Vzzk_Mac.app.tar.gz)
+- [리눅스 버전](https://github.com/auejin/vzzk-bot/releases/latest/download/Vzzk_Ubuntu.AppImage.tar.gz)
+
+## VZZK으로 뭘 할 수 있나요? 🎮
+
+1. **실시간 소통**: 방송에 봇 계정을 초대할 필요가 없어요! VZZK은 여러분의 치지직 계정으로 시청자와 소통합니다. 커스텀 이모티콘도 자유롭게 쓰세요!
+
+2. **방송 도구**: 시청자의 적극적인 방송 참여를 유도하는 여러 도구가 있어요!
+   - 시청자 투표? OK! 
+   - 랜덤 추첨? OK! 
+   - 투표 1등을 뽑은 시청자들을 랜덤 추첨? 당연히 OK!
+   - OBS로 창 화면을 공유하면 실시간으로 결과를 보여줄 수 있답니다! 
+
+3. **플러그인**: 트위치 시절에 쓰던 포인트 보상을 그대로 재현할 수 있어요!
+   - **SR봇**: 시청자들이 채팅으로 음악을 신청하고 제어할 수 있어요. DJ가 된 것 같은 기분!
+   - **TITS**: 버튜버 여러분! 시청자들이 채팅으로 여러분에게 아이템을 던질 수 있어요!
+   - 더 많은 플러그인들이 계속 나오고 있으니 기대해주세요!
+
+## 나도 VZZK 개발에 참여하고 싶어요! 🛠️
+
+여러분의 아이디어로 VZZK을 더 멋지게 만들어보는 건 어떨까요? 개발에 참여하고 싶다면 언제든 환영이에요!
+
+VZZK과 함께 여러분의 방송을 더욱 재미있고 특별하게 만들어보세요! 궁금한 점이 있다면 언제든 물어봐주세요~ 😊
