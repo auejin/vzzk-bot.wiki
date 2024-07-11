@@ -15,6 +15,9 @@ VZZK은 [치지직](https://chzzk.naver.com/) 스트리머 여러분을 위해 �
 
 ## VZZK으로 뭘 할 수 있나요? 🎮
 
+> [!TIP]
+> **[VZZK가 처음이라면 이곳을 먼저 클릭해주세요! 🥰](https://github.com/auejin/vzzk-bot/wiki/VZZK-%EC%B2%AB-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)**
+
 1. **실시간 소통**: 방송에 봇 계정을 초대할 필요가 없어요!
    - VZZK은 여러분의 치지직 계정으로 시청자와 소통합니다. 커스텀 이모티콘도 자유롭게 쓰세요!
 
