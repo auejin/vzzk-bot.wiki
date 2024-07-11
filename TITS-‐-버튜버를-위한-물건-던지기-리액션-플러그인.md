@@ -4,9 +4,9 @@
 
 TITS는 [여기](https://remasuri3.itch.io/tits)에서 다운로드 하실 수 있습니다.
 
-VTube Studio (2D) 아바타를 사용하신다면 [여기](https://www.youtube.com/watch?v=hWOIZqv-u50)를 클릭해 TITS 설정법을 배워보세요.
+VTube Studio (2D) 아바타를 사용하신다면 [여기](https://www.youtube.com/watch?v=hWOIZqv-u50)를 클릭해 TITS 프로그램 사용법을 배워보세요.
 
-VSeeFace (3D) 아바타를 사용하신다면 [여기](https://www.youtube.com/watch?v=qnBIvTmQBv0)를 클릭해 TITS 설정법을 배워보세요.
+VSeeFace (3D) 아바타를 사용하신다면 [여기](https://www.youtube.com/watch?v=qnBIvTmQBv0)를 클릭해 TITS 프로그램 사용법을 배워보세요.
 
 ## 설정
 
