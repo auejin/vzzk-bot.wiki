@@ -1,7 +1,8 @@
 ## VZZK 사용 설명서
 
-- Home
+- [Home](https://github.com/auejin/vzzk-bot/wiki/Home)
 - VZZK 첫 사용 방법
+- 버그 제보 & 피드백
 
 ### 방송 도구
 
