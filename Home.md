@@ -1,8 +1,11 @@
-# <img src="https://i.imgur.com/25zrhS8.png" width="75" height="75"> <br/> VZZK (브이찍) 사용 설명서 📚
+# VZZK 사용 설명서 📚
 
 안녕하세요, VZZK을 찾아주셔서 감사합니다! 🙌
 
-## VZZK이 뭐예요? 🤔
+<img src="https://i.imgur.com/25zrhS8.png" width="75" height="75"> <br/>
+
+
+## VZZK (브이찍)이 뭐예요? 🤔
 
 VZZK은 [치지직](https://chzzk.naver.com/) 스트리머 여러분을 위해 만든 초강력 방송 도우미예요! 채팅 봇부터 방송 도구까지 다양한 기능을 한 번에 쓸 수 있답니다.
 
