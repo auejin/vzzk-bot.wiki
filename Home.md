@@ -1,4 +1,4 @@
-# VZZK (브이찍) 사용 설명서 📚
+# <img src="https://i.imgur.com/25zrhS8.png" width="75" height="75"> <br/> VZZK (브이찍) 사용 설명서 📚
 
 안녕하세요, VZZK을 찾아주셔서 감사합니다! 🙌
 
