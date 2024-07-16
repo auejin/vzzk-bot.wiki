@@ -26,7 +26,9 @@ VZZK와 TITS를 연결한 적이 없다면, 아래 과정을 따라해보세요.
 2. 트리거가 없다면 `NEW TRIGGER` 버튼을 눌러 새로 만들고, `Name`에 원하는 이름을 적어줍니다.
 3. VZZK에서 던지기 반응 규칙을 정의할 때, [트리거 이름](#트리거-이름)을 방금 정한 `Name` 값으로 입력합니다.
 
-   <img src="https://i.imgur.com/7scZzbc.png" width="600">
+   입력 후 `+` 버튼을 눌러야 규칙이 저장됩니다! 저장된 규칙 옆에는 삭제를 위한 `-` 버튼이 있습니다.
+
+   <img src="https://i.imgur.com/tDnQSrR.png" width="600">
 
 ## 설정
 
