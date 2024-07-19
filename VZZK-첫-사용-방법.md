@@ -34,7 +34,7 @@
   * 현재 [투표](https://github.com/auejin/vzzk-bot/wiki/%ED%88%AC%ED%91%9C) 기능과 [시청자 추첨](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8) 기능을 제공합니다.
 * [SR봇](https://github.com/auejin/vzzk-bot/wiki/SR%EB%B4%87-%E2%80%90-%EB%B0%A9%EC%86%A1-%EC%9D%8C%EC%95%85-%EC%B6%94%EC%B2%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)
   * SR봇 플러그인이 활성화 된 경우 사용할 수 있습니다.
-  * 방송 음악을 실시간으로 제어하고, 신청 목록을 관리할 수 있습니다.
+  * 방송 음악을 실시간으로 제어하고, 대기열을 관리할 수 있습니다.
 
 ### 설정 영역
 
