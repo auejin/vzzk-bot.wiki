@@ -14,9 +14,9 @@ VZZK은 [치지직](https://chzzk.naver.com/) 스트리머 여러분을 위해 �
 ## 어떻게 받나요? 💻
 
 여러분의 컴퓨터에 맞는 버전을 골라 다운로드 하세요:
-- [윈도우 VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_0.0.14_x64_en-US.msi.zip)
-- [맥OS VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk.app.tar.gz)
-- [리눅스 VZZK 다운로드](https://storage.googleapis.com/vzzk/release/vzzk_0.0.14_amd64.AppImage.tar.gz)
+- [윈도우 VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Windows.zip)
+- [맥OS VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Mac.tar.gz)
+- [리눅스 VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Ubuntu.tar.gz)
 
 ## VZZK으로 뭘 할 수 있나요? 🎮
 
