@@ -18,6 +18,8 @@ VZZK은 [치지직](https://chzzk.naver.com/) 스트리머 여러분을 위해 �
 - [맥OS VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Mac.tar.gz)
 - [리눅스 VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Ubuntu.tar.gz)
 
+보안상의 이유로 다운로드 또는 실행이 막혔다면 [여기에 적힌 방법](#보안-이슈-해결하기)을 따라해보세요!
+
 ## VZZK으로 뭘 할 수 있나요? 🎮
 
 1. **실시간 소통**: 방송에 봇 계정을 초대할 필요가 없어요!
@@ -40,3 +42,20 @@ VZZK은 [치지직](https://chzzk.naver.com/) 스트리머 여러분을 위해 �
 여러분의 아이디어로 VZZK을 더 멋지게 만들어보는 건 어떨까요? 개발에 참여하고 싶다면 언제든 환영이에요!
 
 VZZK과 함께 여러분의 방송을 더욱 재미있고 특별하게 만들어보세요! 궁금한 점이 있다면 언제든 물어봐주세요~ 😊
+
+## 보안 이슈 해결하기
+
+### 윈도우 PC에서 다운로드가 되지 않나요?
+
+이번에는 [여기 링크를 눌러 다운로드](https://cdn.discordapp.com/attachments/1265632337811607552/1265637422327398482/vzzk-0.0.15.zip?ex=66ad70f3&is=66ac1f73&hm=46d4bd2dfe280affd4cdb81cdc345a6aafb5612fc46d5abc5e302fd73c08dc1d&)해보세요!
+
+다운받은 파일 내부에 있을 `Vzzk_0.0.15_x64-setup.nsis.zip`의 압축을 해제하신 후 실행하시면 설치가 진행됩니다.
+
+이후 VZZK을 실행하면 자동으로 새 버젼으로 업데이트가 이루어집니다!
+
+
+### 맥 OS에서 실행이 되지 않나요?
+
+애플 로고 > System Settings > Privacy & Security에서 VZZK과 관련된 내용이 있다면 Open Anyway 버튼을 눌러줍니다.
+
+![Screenshot 2024-08-02 at 1 16 27 PM](https://github.com/user-attachments/assets/2c810b8e-2960-4e3c-a831-125b3eaa72ca)
