@@ -46,5 +46,7 @@
   * 시청자가 방송 배경 음악을 제어할 수 있게 해주는 플러그인 입니다.
 * [자동 응답 봇](https://github.com/auejin/vzzk-bot/wiki/%EC%9E%90%EB%8F%99-%EC%9D%91%EB%8B%B5-%EB%B4%87-%E2%80%90-%EB%AA%85%EB%A0%B9%EC%96%B4-%EA%B8%B0%EB%B0%98%EC%9D%98-%EC%9E%90%EB%8F%99-%EC%9E%85%EB%A0%A5-%EC%B1%97%EB%B4%87)
   * 시청자의 명령어, 키워드에 따라 자동으로 답변을 해주는 플러그인 입니다.
+* [채팅 읽기 봇 (TTS)](https://github.com/auejin/vzzk-bot/wiki/%EC%B1%84%ED%8C%85-%EC%9D%BD%EA%B8%B0-%EB%B4%87-%E2%80%90-%EC%B9%98%EC%A7%80%EC%A7%81-%EC%B1%84%ED%8C%85%EC%9D%84-%EC%9D%BD%EC%96%B4%EC%A3%BC%EB%8A%94-TTS-%EB%B4%87)
+  * 시청자의 채팅 내용을 스트리머가 듣기 편하게 바꿔서 읽어주는 플러그인 입니다.
 * [Twitch Integrated Throwing System (TITS)](https://github.com/auejin/vzzk-bot/wiki/TITS-%E2%80%90-%EB%B2%84%ED%8A%9C%EB%B2%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%BC%EA%B1%B4-%EB%8D%98%EC%A7%80%EA%B8%B0-%EB%A6%AC%EC%95%A1%EC%85%98-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)
   * 시청자가 채팅으로 VTube Studio (2D), VSeeFace (3D) 버튜버 아바타에 물건을 던질 수 있게 해주는 플러그인 입니다.
