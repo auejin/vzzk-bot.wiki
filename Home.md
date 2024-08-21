@@ -48,11 +48,11 @@ VZZK과 함께 여러분의 방송을 더욱 재미있고 특별하게 만들어
 
 ### 윈도우 PC에서 다운로드가 되지 않나요?
 
-이번에는 [여기 링크를 눌러 다운로드](https://cdn.discordapp.com/attachments/1265632337811607552/1265637422327398482/vzzk-0.0.15.zip?ex=66ad70f3&is=66ac1f73&hm=46d4bd2dfe280affd4cdb81cdc345a6aafb5612fc46d5abc5e302fd73c08dc1d&)해보세요!
+이번에는 [여기 링크](https://www.dropbox.com/scl/fi/5606t4b5eyvpg1ufv8f02/Vzzk_v0.1.0.zip?rlkey=i9ldxouynd3rst39ssvn9tedv&st=f5dkp12d&dl=0)를 통해 ZIP 파일을 다운로드 해보세요!
 
-다운받은 파일 내부에 있을 `Vzzk_0.0.15_x64-setup.nsis.zip`의 압축을 해제하신 후 실행하시면 설치가 진행됩니다.
+위 ZIP 파일의 압축을 해제하신 후, 사용하고 계시는 컴퓨터의 운영체제에 맞는 파일의 압축을 해제하시면 설치파일을 얻으실 수 있습니다.
 
-이후 VZZK을 실행하면 자동으로 새 버젼으로 업데이트가 이루어집니다!
+설치가 완료된 후 VZZK을 실행하시면 자동으로 새 버젼으로 업데이트가 이루어집니다!
 
 
 ### 맥 OS에서 실행이 되지 않나요?
