@@ -7,7 +7,7 @@
 
 ## VZZK (브이찍)이 뭐예요? 🤔
 
-VZZK은 [치지직](https://chzzk.naver.com/) 스트리머분들을 위해 만든 초강력 방송 도우미예요! 채팅 봇부터 방송 도구까지 다양한 기능을 한 번에 쓸 수 있답니다.
+VZZK은 [치지직](https://chzzk.naver.com/) 스트리머분들을 위해 만든 초강력 방송 도우미예요! 채팅 봇부터 방송 도구까지 다양한 기능을 하나의 프로그램으로 관리할 수 있어요!
 
   > **[VZZK을 처음 사용하시나요? 여기에서 쉽게 시작하실 수 있답니다!](https://github.com/auejin/vzzk-bot/wiki/VZZK-%EC%B2%AB-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)**
 
