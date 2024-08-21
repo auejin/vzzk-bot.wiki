@@ -1,25 +1,27 @@
 ## 첫 사용 방법
 
-1. 왼쪽에 있는 설정 탭에서 '치지직' 클릭
-2. 방송할 치지직 채널 주소 붙여넣기
-3. 아래에 있는 [네이버 쿠키 얻는 법](#네이버-쿠키-얻는-법) 보고 `NID_AUT`랑 `NID_SES` 값 복사해오기
-4. 왼쪽 VZZK 탭에서 '연결하기' 누르기
-5. 오른쪽에 있는 회색 토글 버튼 누르면 방송 준비 끝!
+1. 왼쪽 VZZK 탭에서 '연결하기'를 누릅니다.
+2. 오른쪽 상단에 있는 회색 토글 버튼을 누릅니다. 이 버튼은 '모두 연결하기' 버튼입니다.
 
-## 네이버 쿠키 얻는 법
+    - 윈도우
+      1. '치지직 로그인 실패' 팝업이 뜬다면, '확인' 버튼을 눌러 로그인을 시작합니다.
+      2. 네이버 로그인 팝업창에서 본인의 계정으로 로그인합니다. 로그인 성공 시 팝업은 자동으로 닫힙니다.
+      3. '치지직 로그인 성공' 팝업이 뜬다면 '확인' 버튼을 누릅니다.
+      4. 위에서 눌렀던 VZZK 탭의 회색 토글 버튼을 다시 누릅니다.
 
-1. [네이버 로그인](https://nid.naver.com/nidlogin.login?svctype=262144&url=https%3A%2F%2Fchzzk.naver.com%2F328e7f44058c9ed319417ed930079985) 하기
-2. F12 키 눌러서 개발자 도구 열기
-3. Chrome의 경우 '애플리케이션(Application)' 탭 선택, Edge의 경우 '+' 버튼 누르고 '응용 프로그램' 탭 선택
-4. 왼쪽에서 '쿠키(Cookie)' 더블클릭하고 `https://chzzk.naver.com` 선택
-5. `NID_AUT`랑 `NID_SES` 값 복사하기
+    - 맥, 리눅스
+      1. '치지직 로그인 실패' 팝업이 뜬다면, '확인' 버튼을 눌러 쿠키 값 설정으로 이동합니다.
+      3. 아래의 [치지직 쿠키 입력](#치지직-쿠키-입력-맥-리눅스) 문단을 참고하여 `NID_AUT`랑 `NID_SES` 값을 입력합니다.
+      4. 위에서 눌렀던 VZZK 탭의 회색 토글 버튼을 다시 누릅니다.
+
+3. 이제 방송 준비가 완료되었습니다! 🎉
 
 ## VZZK 간단 사용 방법
 
-* 프로그램을 켜게 되면 VZZK은 사용자의 `NID_SES`, `NID_AUT`값을 확인합니다.
-* 위 두 값이 비어있지 않으면 VZZK은 활성화 된 플러그인을 모두 연결합니다.
+* 프로그램을 켜게 되면 VZZK은 사용자의 쿠키값(`NID_SES`, `NID_AUT`)을 확인합니다.
+* 쿠키값이 비어있지 않으면 VZZK은 활성화 된 플러그인을 모두 연결합니다.
 * 방송에서 사용하지 않는 플러그인은 `플러그인 사용` 토글을 눌러서 비활성화 할 수 있습니다.
-* NID_SES, NID_AUT값은 유효기간이 있습니다. 이 기간이 지나면 치지직 계정에 로그인을 할 수 없게 되며, 이를 업데이트 해달라는 팝업이 뜨게 됩니다.
+* 쿠키값이 비어있다면 VZZK은 네이버 로그인 팝업을 보여줍니다. 로그인하여 쿠키값을 채워주세요.
 
 ## VZZK 화면 구성
 
@@ -50,3 +52,28 @@
   * 시청자의 채팅 내용을 스트리머가 듣기 편하게 바꿔서 읽어주는 플러그인 입니다.
 * [Twitch Integrated Throwing System (TITS)](https://github.com/auejin/vzzk-bot/wiki/TITS-%E2%80%90-%EB%B2%84%ED%8A%9C%EB%B2%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%BC%EA%B1%B4-%EB%8D%98%EC%A7%80%EA%B8%B0-%EB%A6%AC%EC%95%A1%EC%85%98-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)
   * 시청자가 채팅으로 VTube Studio (2D), VSeeFace (3D) 버튜버 아바타에 물건을 던질 수 있게 해주는 플러그인 입니다.
+
+
+## 치지직 쿠키 입력 (윈도우)
+
+쿠키 값은 유효기간이 있습니다. 유효기간이 지나면 치지직 채팅방과 연결할 수 없게 됩니다.
+쿠키 값을 비워둔 후 연결을 시도하면, 네이버 로그인을 다시 할 수 있게 됩니다.
+
+1. 왼쪽 설정 탭에서 '치지직'을 누르고, `NID_AUT`와 `NID_SES`값이 채워져있다면 비워둡니다.
+2. 왼쪽 VZZK 탭에서 '연결하기' 누르고, 오른쪽 상단에 있는 회색 토글 버튼을 눌러 연결을 시도합니다.
+3. 네이버로 로그인하면 `NID_AUT`와 `NID_SES`값이 자동으로 채워집니다.
+
+## 치지직 쿠키 입력 (맥, 리눅스)
+
+1. [여기 링크](https://nid.naver.com/nidlogin.login?svctype=262144&url=https%3A%2F%2Fchzzk.naver.com%2F328e7f44058c9ed319417ed930079985)를 눌러 로그인 하기
+
+2. 로그인 성공 후 브라우져의 개발자 도구 열기
+    - Chrome 또는 Arc: Option + Cmd + S 누르기
+    - Safari: [여기 링크](https://support.apple.com/ko-kr/guide/safari/sfri20948/mac) 참고
+    - Firefox: [Firefox Developer Edition](https://www.mozilla.org/ko/firefox/developer/) 설치 후 Option + Cmd + S 누르기
+
+3. `https://chzzk.naver.com`의 쿠키 값을 확인하기
+    - Chrome 또는 Arc: '애플리케이션(Application)' 탭 선택, 왼쪽에서 '쿠키(Cookie)' 더블클릭하고 `https://chzzk.naver.com` 선택
+    - Safari 또는 Firefox: '저장소(Storage)' 탭 선택, 왼쪽에서 `Cookies - chzzk.naver.com` 선택
+
+5. `NID_AUT`랑 `NID_SES` 값 복사하기
