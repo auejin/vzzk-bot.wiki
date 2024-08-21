@@ -31,7 +31,7 @@ VZZK은 [치지직](https://chzzk.naver.com/) 스트리머 여러분을 위해 �
    - 투표 1등을 뽑은 시청자들을 랜덤 추첨? 당연히 OK!
    - OBS로 창 화면을 공유하면 실시간으로 결과를 보여줄 수 있답니다! 
 
-3. **플러그인**: 트위치 시절에 쓰던 포인트 보상을 그대로 재현할 수 있어요!
+3. **플러그인**: 트위치 시절에 쓰던 포인트 보상, 유료 후원 미션을 그대로 재현할 수 있어요!
    - **[SR 봇](https://github.com/auejin/vzzk-bot/wiki/SR%EB%B4%87-%E2%80%90-%EB%B0%A9%EC%86%A1-%EC%9D%8C%EC%95%85-%EC%B6%94%EC%B2%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)**: 시청자들이 채팅으로 음악을 신청하고 제어할 수 있어요. DJ가 된 것 같은 기분!
    - **[자동 응답 봇](https://github.com/auejin/vzzk-bot/wiki/%EC%9E%90%EB%8F%99-%EC%9D%91%EB%8B%B5-%EB%B4%87-%E2%80%90-%EB%AA%85%EB%A0%B9%EC%96%B4-%EA%B8%B0%EB%B0%98%EC%9D%98-%EC%9E%90%EB%8F%99-%EC%9E%85%EB%A0%A5-%EC%B1%97%EB%B4%87)**: 시청자의 인사를 놓치지 마세요! 구독자 이모티콘을 활용할 수 있답니다!
    - **[채팅 읽기 봇](https://github.com/auejin/vzzk-bot/wiki/%EC%B1%84%ED%8C%85-%EC%9D%BD%EA%B8%B0-%EB%B4%87-%E2%80%90-%EC%B9%98%EC%A7%80%EC%A7%81-%EC%B1%84%ED%8C%85%EC%9D%84-%EC%9D%BD%EC%96%B4%EC%A3%BC%EB%8A%94-TTS-%EB%B4%87)**: 채팅 내용 중 축약된 인터넷 유행어가 있어도 자연스럽게 읽어드려요!
