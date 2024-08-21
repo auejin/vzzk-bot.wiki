@@ -59,8 +59,10 @@ VZZK과 함께 여러분의 방송을 더욱 재미있고 특별하게 만들어
 
 ### 맥 OS에서 실행이 되지 않나요?
 
-VZZK을 실행하신 후 'Apple 로고' > '시스템 설정 (System Settings)' > '개인정보 보호 및 보안 (Privacy & Security)'을 선택합니다.
+VZZK을 실행하신 후 'Apple 로고' > '시스템 설정 (System Settings)'을 엽니다.
 
-하단에 VZZK과 관련된 내용이 있다면 '그래도 열기 (Open Anyway)' 버튼을 눌러줍니다.
+'개인정보 보호 및 보안 (Privacy & Security)' 탭에 들어가 아래로 스크롤 합니다.
+
+VZZK과 관련된 내용이 있다면 '그래도 열기 (Open Anyway)' 버튼을 눌러줍니다.
 
 ![Screenshot 2024-08-02 at 1 16 27 PM](https://github.com/user-attachments/assets/2c810b8e-2960-4e3c-a831-125b3eaa72ca)
