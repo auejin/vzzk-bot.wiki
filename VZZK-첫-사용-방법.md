@@ -69,9 +69,9 @@
 1. [여기 링크](https://nid.naver.com/nidlogin.login?svctype=262144&url=https%3A%2F%2Fchzzk.naver.com%2F328e7f44058c9ed319417ed930079985)를 눌러 로그인 하기
 
 2. 로그인 성공 후 브라우져의 개발자 도구 열기
-    - **Arc**: Option + Cmd + S 누르기
+    - **Arc**: Option + Cmd + S 또는 F12 누르기
     - **Safari**: [여기 링크](https://support.apple.com/ko-kr/guide/safari/sfri20948/mac) 참고
-    - **Firefox**: [Firefox Developer Edition](https://www.mozilla.org/ko/firefox/developer/) 설치 후 Option + Cmd + S 누르기
+    - **Firefox**: [Firefox Developer Edition](https://www.mozilla.org/ko/firefox/developer/) 설치 후 Option + Cmd + S 또는 F12 누르기
 
 3. `https://chzzk.naver.com`의 쿠키 값을 확인하기
     - **Arc**: '애플리케이션(Application)' 탭 선택, 왼쪽에서 '쿠키(Cookie)' 더블클릭하고 `https://chzzk.naver.com` 선택
