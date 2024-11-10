@@ -123,4 +123,4 @@ VZZK 화면에서 재생 버튼을 누른 것과 동일하게 작동합니다.
  - 현재곡 및 다음곡을 보여주기 (높이 * 2 > 너비 > 높이)
  - 현재곡과 대기열 전체를 보여주기 (너비 < 높이)
 
-OBS에서 방송 오버레이를 추가하는 방법은 [이 곳](https://github.com/auejin/vzzk-bot/wiki/%EB%B0%A9%EC%86%A1-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)을 참고하세요.
+OBS에서 방송 오버레이를 추가하는 방법은 [이 곳](https://github.com/auejin/vzzk-bot/wiki/%EB%B0%A9%EC%86%A1-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4#obs%EC%97%90-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%B6%94%EA%B0%80%ED%95%98%EB%82%98%EC%9A%94)을 참고하세요.
