@@ -48,7 +48,7 @@ VZZK과 함께 여러분의 방송을 더욱 재미있고 특별하게 만들어
 
 ### 윈도우 PC에서 다운로드가 되지 않나요?
 
-이번에는 [여기 링크](https://www.dropbox.com/scl/fi/5606t4b5eyvpg1ufv8f02/Vzzk_v0.1.0.zip?rlkey=i9ldxouynd3rst39ssvn9tedv&st=f5dkp12d&dl=0)를 통해 `Vzzk_v0.1.0.zip` 파일을 다운로드 해보세요!
+이번에는 [여기 링크](https://www.dropbox.com/scl/fi/vfbkpeg8jryyyfd9q3hyq/Vzzk-v0.2.3.zip?rlkey=ag0qfei0kd77yjab5egi72v9k&st=zvm1hz0n&dl=0)를 통해 `Vzzk v0.2.3.zip` 파일을 다운로드 해보세요!
 
 위 ZIP 파일에는 다양한 운영체제를 위한 VZZK 설치파일들이 포함되어 있습니다.
 
