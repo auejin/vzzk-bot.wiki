@@ -29,7 +29,7 @@ VZZK은 [치지직](https://chzzk.naver.com/) 스트리머분들을 위해 만�
    - **[투표](https://github.com/auejin/vzzk-bot/wiki/%ED%88%AC%ED%91%9C)**? OK! 
    - **[시청자 추첨](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8)**? OK! 
    - 투표 1등을 뽑은 시청자들을 랜덤 추첨? 당연히 OK!
-   - 방송 오버레이를 사용하면, 시청자 신청곡과 투표 상황을 실시간으로 중계할 수 있답니다! 
+   - **[방송 오버레이](https://github.com/auejin/vzzk-bot/wiki/%EB%B0%A9%EC%86%A1-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)** 를 사용하면, 시청자 신청곡과 투표 상황을 실시간으로 중계할 수 있답니다! 
 
 3. **플러그인**: 트위치 시절에 쓰던 포인트 보상, 유료 후원 미션을 그대로 재현할 수 있어요!
    - **[SR 봇](https://github.com/auejin/vzzk-bot/wiki/SR%EB%B4%87-%E2%80%90-%EB%B0%A9%EC%86%A1-%EC%9D%8C%EC%95%85-%EC%B6%94%EC%B2%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)**: 시청자들이 채팅으로 음악을 신청하고 제어할 수 있어요. DJ가 된 것 같은 기분!
