@@ -6,6 +6,7 @@
 ### 방송 도구
 
 - [투표](https://github.com/auejin/vzzk-bot/wiki/%ED%88%AC%ED%91%9C)
+- [룰렛](https://github.com/auejin/vzzk-bot/wiki/%EB%A3%B0%EB%A0%9B)
 - [시청자 추첨](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8)
 - [방송 오버레이](https://github.com/auejin/vzzk-bot/wiki/%EB%B0%A9%EC%86%A1-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)
 
