@@ -33,7 +33,7 @@
   * 플러그인의 연결 상태를 확인할 수 있습니다.
 * **방송 도우미**
   * 방송을 진행하는 도중에 사용할 수 있는 도구입니다.
-  * 현재 [투표](https://github.com/auejin/vzzk-bot/wiki/%ED%88%AC%ED%91%9C) 기능과 [시청자 추첨](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8) 기능을 제공합니다.
+  * 현재 [투표](https://github.com/auejin/vzzk-bot/wiki/%ED%88%AC%ED%91%9C), [룰렛](https://github.com/auejin/vzzk-bot/wiki/%EB%A3%B0%EB%A0%9B), [시청자 추첨](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8) 기능을 제공합니다.
 * [**SR봇**](https://github.com/auejin/vzzk-bot/wiki/SR%EB%B4%87-%E2%80%90-%EB%B0%A9%EC%86%A1-%EC%9D%8C%EC%95%85-%EC%B6%94%EC%B2%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)
   * SR봇 플러그인이 활성화 된 경우 사용할 수 있습니다.
   * 방송 음악을 실시간으로 제어하고, 대기열을 관리할 수 있습니다.
@@ -50,6 +50,8 @@
   * 시청자의 명령어, 키워드에 따라 자동으로 답변을 해주는 플러그인 입니다.
 * [**채팅 읽기 봇** (TTS)](https://github.com/auejin/vzzk-bot/wiki/%EC%B1%84%ED%8C%85-%EC%9D%BD%EA%B8%B0-%EB%B4%87-%E2%80%90-%EC%B9%98%EC%A7%80%EC%A7%81-%EC%B1%84%ED%8C%85%EC%9D%84-%EC%9D%BD%EC%96%B4%EC%A3%BC%EB%8A%94-TTS-%EB%B4%87)
   * 시청자의 채팅 내용을 스트리머가 듣기 편하게 바꿔서 읽어주는 플러그인 입니다.
+* [**룰렛 봇**](https://github.com/auejin/vzzk-bot/wiki/%EB%A3%B0%EB%A0%9B)
+  * 시청자가 채팅이나 도네이션으로 스트리머가 사전에 만들어둔 룰렛을 돌릴 수 있는 플러그인 입니다.
 * [**Twitch Integrated Throwing System** (TITS)](https://github.com/auejin/vzzk-bot/wiki/TITS-%E2%80%90-%EB%B2%84%ED%8A%9C%EB%B2%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%BC%EA%B1%B4-%EB%8D%98%EC%A7%80%EA%B8%B0-%EB%A6%AC%EC%95%A1%EC%85%98-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)
   * 시청자가 채팅으로 VTube Studio (2D), VSeeFace (3D) 버튜버 아바타에 물건을 던질 수 있게 해주는 플러그인 입니다.
 
