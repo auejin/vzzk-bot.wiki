@@ -25,24 +25,25 @@ VZZK은 [치지직](https://chzzk.naver.com/) 스트리머분들을 위해 만�
 1. **실시간 소통**: 방송에 봇 계정을 초대할 필요가 없어요!
    - VZZK은 여러분의 치지직 계정으로 시청자와 소통합니다. 커스텀 이모티콘도 자유롭게 쓰세요!
 
-2. **방송 도구**: 시청자의 적극적인 방송 참여를 유도하는 여러 도구가 있어요!
+2. **원하는 기능만 쏙쏙**: 방송을 원하는 대로 커스텀하세요!
+
+   - VZZK은 방송에 필요한 기능을 직접 선택하고 설정할 수 있도록 돕습니다.
+   - 특정 기능을 채팅으로 받을지, 도네이션으로 받을지도 자유롭게 정할 수 있죠.
+   - 이를 통해 시청자의 방송 참여도를 높이고 방송 수익을 극대화할 수 있습니다.
+
+3. **방송 도구**: 시청자의 적극적인 방송 참여를 유도하는 여러 도구가 있어요!
    - **[투표](https://github.com/auejin/vzzk-bot/wiki/%ED%88%AC%ED%91%9C)**? OK! 
+   - **[룰렛](https://github.com/auejin/vzzk-bot/wiki/%EB%A3%B0%EB%A0%9B)**? OK! 
    - **[시청자 추첨](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8)**? OK! 
    - 투표 1등을 뽑은 시청자들을 랜덤 추첨? 당연히 OK!
-   - **[방송 오버레이](https://github.com/auejin/vzzk-bot/wiki/%EB%B0%A9%EC%86%A1-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)** 를 사용하면, 시청자 신청곡과 투표 상황을 실시간으로 중계할 수 있답니다! 
+   - **[방송 오버레이](https://github.com/auejin/vzzk-bot/wiki/%EB%B0%A9%EC%86%A1-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)** 를 사용하면 시청자 추첨, 투표 및 룰렛을 실시간으로 중계할 수 있답니다! 
 
-3. **플러그인**: 트위치 시절에 쓰던 포인트 보상, 유료 후원 미션을 그대로 재현할 수 있어요!
+4. **플러그인**: 트위치 시절에 쓰던 포인트 보상, 유료 후원 미션을 그대로 재현할 수 있어요!
    - **[SR 봇](https://github.com/auejin/vzzk-bot/wiki/SR%EB%B4%87-%E2%80%90-%EB%B0%A9%EC%86%A1-%EC%9D%8C%EC%95%85-%EC%B6%94%EC%B2%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)**: 시청자들이 채팅으로 음악을 신청하고 제어할 수 있어요. DJ가 된 것 같은 기분!
    - **[자동 응답 봇](https://github.com/auejin/vzzk-bot/wiki/%EC%9E%90%EB%8F%99-%EC%9D%91%EB%8B%B5-%EB%B4%87-%E2%80%90-%EB%AA%85%EB%A0%B9%EC%96%B4-%EA%B8%B0%EB%B0%98%EC%9D%98-%EC%9E%90%EB%8F%99-%EC%9E%85%EB%A0%A5-%EC%B1%97%EB%B4%87)**: 시청자의 인사를 놓치지 마세요! 구독자 이모티콘을 활용할 수 있답니다!
    - **[채팅 읽기 봇](https://github.com/auejin/vzzk-bot/wiki/%EC%B1%84%ED%8C%85-%EC%9D%BD%EA%B8%B0-%EB%B4%87-%E2%80%90-%EC%B9%98%EC%A7%80%EC%A7%81-%EC%B1%84%ED%8C%85%EC%9D%84-%EC%9D%BD%EC%96%B4%EC%A3%BC%EB%8A%94-TTS-%EB%B4%87)**: 채팅 내용 중 축약된 인터넷 유행어가 있어도 자연스럽게 읽어드려요!
    - **[TITS](https://github.com/auejin/vzzk-bot/wiki/TITS-%E2%80%90-%EB%B2%84%ED%8A%9C%EB%B2%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%BC%EA%B1%B4-%EB%8D%98%EC%A7%80%EA%B8%B0-%EB%A6%AC%EC%95%A1%EC%85%98-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)**: 버튜버 여러분! 시청자들이 채팅으로 여러분에게 아이템을 던질 수 있어요!
    - 더 많은 플러그인들이 계속 나오고 있으니 기대해주세요!
-
-## 나도 VZZK 개발에 참여하고 싶어요! 🛠️
-
-여러분의 아이디어로 VZZK을 더 멋지게 만들어보는 건 어떨까요? 개발에 참여하고 싶다면 언제든 환영이에요!
-
-VZZK과 함께 여러분의 방송을 더욱 재미있고 특별하게 만들어보세요! 궁금한 점이 있다면 언제든 물어봐주세요~ 😊
 
 ## 보안 이슈 해결하기
 
