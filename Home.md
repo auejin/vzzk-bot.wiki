@@ -17,9 +17,9 @@ VZZK은 [치지직](https://chzzk.naver.com/) 스트리머분들을 위해, 스�
 여러분의 컴퓨터에 맞는 버전을 골라 다운로드 하세요:
 
 - [**윈도우** VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Windows.zip)
-- [**맥OS** VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Mac.tar.gz)
+- [**맥OS (Apple Silicon)** VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Mac_arm64.tar.gz)
+- [**맥OS (Intel)** VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Mac_x64.tar.gz)
 - [**리눅스** VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Ubuntu.tar.gz)
-
 
 보안 프로그램이 다운로드나 실행을 막아도 놀라지 마세요! VZZK은 안전한 프로그램입니다.
 [아래의 보안 이슈 해결하기](#보안-이슈-해결하기)를 참고해 간단히 해결할 수 있어요.
@@ -32,27 +32,29 @@ VZZK 하나면 여러분의 치지직 방송이 훨씬 더 풍성하고 즐거�
 
 시청자의 참여를 이끌어내는 강력한 도구들이 준비되어 있어요.
 
-* **[투표](https://github.com/auejin/vzzk-bot/wiki/%ED%88%AC%ED%91%9C)**: 방송 중 시청자의 의견이 궁금한가요? 바로 투표를 열어보세요!
-* **[룰렛](https://github.com/auejin/vzzk-bot/wiki/%EB%A3%B0%EB%A0%9B)**: 벌칙이나 이벤트를 정할 땐 짜릿한 룰렛만 한 게 없죠!
-* **[시청자 추첨](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8)**: 감사한 시청자분들께 선물을! 공정하고 재미있게 추첨을 진행하세요. (투표 기능과 연동도 가능합니다!)
-* **[방송 오버레이](https://github.com/auejin/vzzk-bot/wiki/%EB%B0%A9%EC%86%A1-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)**: 투표, 룰렛, 추첨의 모든 과정을 화면 공유 없이도 방송에 보여줄 수 있어요!
+- **[투표](https://github.com/auejin/vzzk-bot/wiki/%ED%88%AC%ED%91%9C)**: 방송 중 시청자의 의견이 궁금한가요? 바로 투표를 열어보세요!
+- **[룰렛](https://github.com/auejin/vzzk-bot/wiki/%EB%A3%B0%EB%A0%9B)**: 벌칙이나 이벤트를 정할 땐 짜릿한 룰렛만 한 게 없죠!
+- **[시청자 추첨](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8)**: 감사한 시청자분들께 선물을! 공정하고 재미있게 추첨을 진행하세요. (투표 기능과 연동도 가능합니다!)
+- **[방송 오버레이](https://github.com/auejin/vzzk-bot/wiki/%EB%B0%A9%EC%86%A1-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)**: 투표, 룰렛, 추첨의 모든 과정을 화면 공유 없이도 방송에 보여줄 수 있어요!
 
 ### 🔧 방송을 내 마음대로 커스텀하세요
 
 방송 스타일에 맞게 VZZK의 모든 기능을 자유롭게 설정할 수 있습니다.
 
-* <u>**원하는 기능만 쏙쏙**</u>: 스트리머님에게 필요한 기능만 골라 활성화할 수 있어요.
-* <u>**채팅 vs 후원 설정**</u>: 특정 기능을 채팅 명령으로만 받을지, 치즈 후원 (도네이션)으로만 받을지 자유롭게 정할 수 있습니다.
-* <u>**치즈 도네이션 유도**</u>: 시청자의 참여를 자연스럽게 유도하고 방송 수익도 높여보세요!
+- <u>**원하는 기능만 쏙쏙**</u>: 스트리머님에게 필요한 기능만 골라 활성화할 수 있어요.
+- <u>**채팅 vs 후원 설정**</u>: 특정 기능을 채팅 명령으로만 받을지, 치즈 후원 (도네이션)으로만 받을지 자유롭게 정할 수 있습니다.
+- <u>**치즈 도네이션 유도**</u>: 시청자의 참여를 자연스럽게 유도하고 방송 수익도 높여보세요!
 
-### 🚀 강력한 플러그인으로 날개를 달아주세요
+### 🚀 강력한 기능으로 날개를 달아주세요
 
-혹시 트위치 시절의 편리한 기능들이 그리우셨나요? VZZK이 플러그인으로 완벽하게 재현했습니다!
+혹시 트위치 시절의 편리한 기능들이 그리우셨나요? VZZK이 완벽하게 재현했습니다!
 
-* **[SR 봇](https://github.com/auejin/vzzk-bot/wiki/SR%EB%B4%87-%E2%80%90-%EB%B0%A9%EC%86%A1-%EC%9D%8C%EC%95%8C-%EC%B6%94%EC%B2%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)**: 시청자가 직접 DJ가 되는 **음악 신청 봇**! 채팅으로 음악을 신청하고 제어할 수 있어요.
-* **[자동 응답 봇](https://github.com/auejin/vzzk-bot/wiki/%EC%9E%90%EB%8F%99-%EC%9D%91%EB%8B%B5-%EB%B4%87-%E2%80%90-%EB%AA%85%EB%A0%B9%EC%96%B4-%EA%B8%B0%EB%B0%98%EC%9D%98-%EC%9E%90%EB%8F%99-%EC%9E%85%EB%A0%A5-%EC%B1%97%EB%B4%87)**: 시청자의 반가운 인사를 놓치지 마세요! 구독자 이모티콘까지 활용하는 똑똑한 봇입니다.
-* **[채팅 읽기 봇](https://github.com/auejin/vzzk-bot/wiki/%EC%B1%44%ED%8C%5C-%EC%9D%BD%EA%B8%B0-%EB%B4%87-%E2%80%90-%EC%B9%98%EC%A7%80%EC%A7%81-%EC%B1%84%ED%8C%5C%EC%9D%84-%EC%9D%BD%EC%96%B4%EC%A3%BC%EB%8A%94-TTS-%EB%B4%87)**: 컨텐츠에 집중하느라 채팅을 놓치신다고요? 어려운 인터넷 유행어(밈)까지 자연스럽게 읽어주는 **TTS 봇**이 도와드릴게요.
-* **[TITS](https://github.com/auejin/vzzk-bot/wiki/TITS-%E2%80%90-%EB%B2%84%ED%8A%9C%EB%B2%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%BC%EA%B1%B4-%EB%8D%98%EC%A7%80%EA%B8%B0-%EB%A6%AC%EC%95%A1%EC%85%98-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)**: 버튜버라면 주목! 시청자가 채팅으로 화면 속 아바타 캐릭터에게 아이템을 던지는 **물건 던지기 리액션** 기능입니다. VTube Studiuo, Warudo, VSeeFace 모두 가능!
+- **[노래 신청 봇](https://github.com/auejin/vzzk-bot/wiki/SR%EB%B4%87-%E2%80%90-%EB%B0%A9%EC%86%A1-%EC%9D%8C%EC%95%85-%EC%B6%94%EC%B2%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)**: 시청자가 직접 DJ가 되는 **음악 신청 봇**! 채팅으로 음악을 신청하고 제어할 수 있어요.
+- **[자동 응답 봇](https://github.com/auejin/vzzk-bot/wiki/%EC%9E%90%EB%8F%99-%EC%9D%91%EB%8B%B5-%EB%B4%87-%E2%80%90-%EB%AA%85%EB%A0%B9%EC%96%B4-%EA%B8%B0%EB%B0%98%EC%9D%98-%EC%9E%90%EB%8F%99-%EC%9E%85%EB%A0%A5-%EC%B1%97%EB%B4%87)**: 시청자의 반가운 인사를 놓치지 마세요! 구독자 이모티콘까지 활용하는 똑똑한 봇입니다.
+- **[채팅 읽기 봇](https://github.com/auejin/vzzk-bot/wiki/%EC%B1%84%ED%8C%85-%EC%9D%BD%EA%B8%B0-%EB%B4%87-%E2%80%90-%EC%B9%98%EC%A7%80%EC%A7%81-%EC%B1%84%ED%8C%85%EC%9D%84-%EC%9D%BD%EC%96%B4%EC%A3%BC%EB%8A%94-TTS-%EB%B4%87)**: 컨텐츠에 집중하느라 채팅을 놓치신다고요? 어려운 인터넷 유행어(밈)까지 자연스럽게 읽어주는 **TTS 봇**이 도와드릴게요.
+- **[자동 자막](https://github.com/auejin/vzzk-bot/wiki/%EC%9E%90%EB%8F%99-%EC%9E%90%EB%A7%89-%E2%80%90-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9D%8C%EC%84%B1-%EC%9D%B8%EC%8B%9D-%EC%9E%90%EB%A7%89-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)**: 스트리머의 음성을 실시간으로 인식해 **자동 자막 오버레이**로 보여줍니다!
+- **[도네이션 목표](https://github.com/auejin/vzzk-bot/wiki/%EB%8F%84%EB%84%A4%EC%9D%B4%EC%85%98-%EB%AA%A9%ED%91%9C-%E2%80%90-%ED%9B%84%EC%9B%90-%EB%AA%A9%ED%91%9C-%EC%A7%84%ED%96%89%EB%A5%A0-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)**: 후원 목표를 설정하고 **실시간 진행률**을 오버레이로 보여줍니다! 목표 달성 시 자동 축하 메시지도!
+- **[TITS](https://github.com/auejin/vzzk-bot/wiki/TITS-%E2%80%90-%EB%B2%84%ED%8A%9C%EB%B2%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%BC%EA%B1%B4-%EB%8D%98%EC%A7%80%EA%B8%B0-%EB%A6%AC%EC%95%A1%EC%85%98-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)**: 버튜버라면 주목! 시청자가 채팅으로 화면 속 아바타 캐릭터에게 아이템을 던지는 **물건 던지기 리액션** 기능입니다. VTube Studio, Warudo, VSeeFace 모두 가능!
 
 이 외에도 강력한 플러그인들이 계속 추가되고 있으니 기대해주세요!
 
