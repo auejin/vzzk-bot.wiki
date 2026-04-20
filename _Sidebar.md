@@ -2,6 +2,7 @@
 
 - [Home](https://github.com/auejin/vzzk-bot/wiki/Home)
 - [**VZZK 첫 사용 방법 👀✨**](https://github.com/auejin/vzzk-bot/wiki/VZZK-%EC%B2%AB-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
+- [**VZZK Pro 안내**](https://github.com/auejin/vzzk-bot/wiki/VZZK-Pro-%EC%95%88%EB%82%B4)
 
 ### 시청자 참여 도구
 
