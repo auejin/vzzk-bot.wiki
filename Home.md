@@ -64,11 +64,11 @@ VZZK 하나면 여러분의 치지직 방송이 훨씬 더 풍성하고 즐거�
 
 ### 윈도우 PC에서 다운로드가 되지 않나요?
 
-메인 다운로드 링크가 작동하지 않는다면, [여기 대체 링크](https://www.dropbox.com/scl/fi/vfbkpeg8jryyyfd9q3hyq/Vzzk-v0.2.3.zip?rlkey=ag0qfei0kd77yjab5egi72v9k&st=zvm1hz0n&dl=0)를 통해 `Vzzk v0.2.3.zip` 파일을 다운로드 해보세요.
+메인 다운로드 링크가 작동하지 않는다면, [여기 대체 링크](https://www.dropbox.com/scl/fi/eg8oawfthtvuje0av8h3s/Vzzk-v1.1.6.zip?rlkey=osk5hzc05nao11fcr40kb87ti&st=3kix829a&dl=0)를 통해 `Vzzk v1.1.6.zip` 파일을 다운로드 해보세요.
 
 > **[중요!]** 이 ZIP 파일 안에는 윈도우, 맥, 리눅스용 구버전 설치 파일이 **모두** 들어있습니다.
 >
-> 1.  다운로드한 `Vzzk v0.2.3.zip` 파일의 압축을 풉니다.
+> 1.  다운로드한 `Vzzk v1.1.6.zip` 파일의 압축을 풉니다.
 > 2.  내부에 있는 **본인 운영체제에 맞는 ZIP 파일 (예: `Vzzk_Windows.zip`)의 압축을 한 번 더 풉니다.**
 > 3.  압축을 푼 폴더 내부의 설치 파일을 실행해 주세요.
 
