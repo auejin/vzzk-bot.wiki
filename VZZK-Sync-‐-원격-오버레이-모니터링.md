@@ -1,5 +1,3 @@
-# VZZK Sync (원격 모니터링) 가이드
-
 VZZK Sync는 OBS가 설치된 메인 송출 PC가 아닌 외부 기기(스마트폰, 태블릿, 노트북 등)에서도 방송 오버레이를 실시간으로 모니터링할 수 있게 해주는 프리미엄 동기화 기능입니다.
 
 ![VZZK Sync 설정](images/sync-main.png)

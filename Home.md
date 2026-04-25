@@ -1,4 +1,3 @@
-# VZZK 사용 설명서
 
 안녕하세요, VZZK (브이찍)을 찾아주셔서 감사합니다.
 
@@ -16,19 +15,19 @@ VZZK은 단순한 챗봇이 아닙니다. 치지직 스트리머와 시청자 �
 
 ### 시청자의 방송 참여율 극대화
 시청자가 단순히 방송을 보는 것을 넘어, 직접 방송의 방향을 결정하고 컨텐츠에 개입할 수 있도록 만듭니다.
-- **[투표](https://github.com/auejin/vzzk-bot/wiki/%ED%88%AC%ED%91%9C) & [룰렛](https://github.com/auejin/vzzk-bot/wiki/%EB%A3%B0%EB%A0%9B)**: 다음 게임 벌칙 정하기, 시청자와 함께 오늘 메뉴 정하기 등 소통 컨텐츠의 도구로 활용하세요.
-- **[시청자 추첨](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8)**: 퀴즈 정답자 중 당첨자를 뽑거나, 팬 서비스 차원의 시청자 참여 이벤트를 공정하게 진행할 수 있습니다.
-- **[TITS (물건 던지기 리액션)](https://github.com/auejin/vzzk-bot/wiki/TITS-%E2%80%90-%EB%B2%84%ED%8A%9C%EB%B2%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%BC%EA%B1%B4-%EB%8D%98%EC%A7%80%EA%B8%B0-%EB%A6%AC%EC%95%A1%EC%85%98-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)**: 버튜버라면 시청자가 화면 속 아바타에게 뿅망치를 던지게 하여 역동적인 리액션을 만들어 낼 수 있습니다.
+- [**투표**](https://github.com/auejin/vzzk-bot/wiki/%ED%88%AC%ED%91%9C) & [**룰렛**](https://github.com/auejin/vzzk-bot/wiki/%EB%A3%B0%EB%A0%9B): 다음 게임 벌칙 정하기, 시청자와 함께 오늘 메뉴 정하기 등 소통 컨텐츠의 도구로 활용하세요.
+- [**시청자 추첨**](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8): 퀴즈 정답자 중 당첨자를 뽑거나, 팬 서비스 차원의 시청자 참여 이벤트를 공정하게 진행할 수 있습니다.
+- [**TITS (던지기 리액션)**](https://github.com/auejin/vzzk-bot/wiki/TITS-%E2%80%90-%EB%B2%84%ED%8A%9C%EB%B2%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%BC%EA%B1%B4-%EB%8D%98%EC%A7%80%EA%B8%B0-%EB%A6%AC%EC%95%A1%EC%85%98-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8): 버튜버라면 시청자가 화면 속 아바타에게 뿅망치를 던지게 하여 역동적인 리액션을 만들어 낼 수 있습니다.
 
 ### 방송 오디오와 시각 효과의 자동화
 컨텐츠에만 집중할 수 있도록 반복적이고 부수적인 작업은 VZZK에 맡겨주세요.
-- **[노래 신청 봇 (SR봇)](https://github.com/auejin/vzzk-bot/wiki/SR%EB%B4%87-%E2%80%90-%EB%B0%A9%EC%86%A1-%EC%9D%8C%EC%95%85-%EC%B6%94%EC%B2%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)**: 시청자가 신청한 배경 음악을 순서대로 자동 재생하여 라디오 같은 분위기를 연출합니다.
-- **[자동 자막](https://github.com/auejin/vzzk-bot/wiki/%EC%9E%90%EB%8F%99-%EC%9E%90%EB%A7%89-%E2%80%90-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9D%8C%EC%84%B1-%EC%9D%B8%EC%8B%9D-%EC%9E%90%EB%A7%89-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4) & [채팅 읽기 봇](https://github.com/auejin/vzzk-bot/wiki/%EC%B1%84%ED%8C%85-%EC%9D%BD%EA%B8%B0-%EB%B4%87-%E2%80%90-%EC%B9%98%EC%A7%80%EC%A7%81-%EC%B1%84%ED%8C%85%EC%9D%84-%EC%9D%BD%EC%96%B4%EC%A3%BC%EB%8A%94-TTS-%EB%B4%87)**: 게임 플레이에 몰입했을 때 음성을 자막으로 표시하거나, 채팅을 음성으로 읽어주어 방송의 접근성을 높입니다.
+- [**노래 신청 봇 (방송 음악 추천)**](https://github.com/auejin/vzzk-bot/wiki/SR%EB%B4%87-%E2%80%90-%EB%B0%A9%EC%86%A1-%EC%9D%8C%EC%95%85-%EC%B6%94%EC%B2%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8): 시청자가 신청한 배경 음악을 순서대로 자동 재생하여 라디오 같은 분위기를 연출합니다.
+- [**자동 자막 (음성 인식)**](https://github.com/auejin/vzzk-bot/wiki/%EC%9E%90%EB%8F%99-%EC%9E%90%EB%A7%89-%E2%80%90-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9D%8C%EC%84%B1-%EC%9D%B8%EC%8B%9D-%EC%9E%90%EB%A7%89-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4) & [**채팅 읽기 봇 (TTS)**](https://github.com/auejin/vzzk-bot/wiki/%EC%B1%84%ED%8C%85-%EC%9D%BD%EA%B8%B0-%EB%B4%87-%E2%80%90-%EC%B9%98%EC%A7%80%EC%A7%81-%EC%B1%84%ED%8C%85%EC%9D%84-%EC%9D%BD%EC%96%B4%EC%A3%BC%EB%8A%94-TTS-%EB%B4%87): 게임 플레이에 몰입했을 때 음성을 자막으로 표시하거나, 채팅을 음성으로 읽어주어 방송의 접근성을 높입니다.
 
 ### 치즈 도네이션(후원) 동기 부여
 VZZK의 기능들은 단순한 편의 도구를 넘어, 시청자가 치즈 후원을 하게 만드는 자연스러운 동기가 될 수 있습니다.
 - 특정 기능(예: 노래 신청, 룰렛 돌리기 등)을 특정 금액 이상의 후원 시에만 동작하게 하여 추가적인 수익 모델을 기획해 보세요.
-- **[도네이션 목표 진행률 오버레이](https://github.com/auejin/vzzk-bot/wiki/%EB%8F%84%EB%84%A4%EC%9D%B4%EC%85%98-%EB%AA%A9%ED%91%9C-%E2%80%90-%ED%9B%84%EC%9B%90-%EB%AA%A9%ED%91%9C-%EC%A7%84%ED%96%89%EB%A5%A0-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)** 를 화면에 띄워 목표 달성의 재미를 공유할 수 있습니다.
+- [**도네이션 목표 (후원 진행률)**](https://github.com/auejin/vzzk-bot/wiki/%EB%8F%84%EB%84%A4%EC%9D%B4%EC%85%98-%EB%AA%A9%ED%91%9C-%E2%80%90-%ED%9B%84%EC%9B%90-%EB%AA%A9%ED%91%9C-%EC%A7%84%ED%96%89%EB%A5%A0-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)을 화면에 띄워 목표 달성의 재미를 공유할 수 있습니다.
 
 ## 다운로드 및 설치
 

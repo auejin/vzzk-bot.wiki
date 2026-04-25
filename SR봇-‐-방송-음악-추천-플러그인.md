@@ -1,5 +1,3 @@
-# SR봇 (방송 음악 추천) 기능 가이드
-
 SR봇(Song Request Bot)은 시청자가 원하는 음악의 유튜브 URL이나 검색어를 채팅으로 신청하면, 방송 배경 음악으로 순서대로 자동 재생해 주는 기능입니다.
 
 ![overlay-sr](https://github.com/user-attachments/assets/e8ea9e6b-6da3-4b75-89aa-e75355d8460e)
