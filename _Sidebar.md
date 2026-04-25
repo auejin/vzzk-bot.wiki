@@ -23,6 +23,7 @@
 - [도네이션 목표 (후원 진행률)](https://github.com/auejin/vzzk-bot/wiki/%EB%8F%84%EB%84%A4%EC%9D%B4%EC%85%98-%EB%AA%A9%ED%91%9C-%E2%80%90-%ED%9B%84%EC%9B%90-%EB%AA%A9%ED%91%9C-%EC%A7%84%ED%96%89%EB%A5%A0-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)
 - [방송 오버레이 (통합 가이드)](https://github.com/auejin/vzzk-bot/wiki/%EB%B0%A9%EC%86%A1-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)
 - [VZZK Sync (원격 모니터링)](https://github.com/auejin/vzzk-bot/wiki/VZZK-Sync-%E2%80%90-%EC%9B%90%EA%B2%A9-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
+- [VZZK Prompter (웹 기반 방송 대시보드)](https://github.com/auejin/vzzk-bot/wiki/VZZK-Prompter-%E2%80%90-%EC%9B%B9-%EA%B8%B0%EB%B0%98-%EB%B0%A9%EC%86%A1-%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C)
 
 ### 기타
 
