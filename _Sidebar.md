@@ -22,6 +22,7 @@
 - [자동 자막 (음성 인식)](https://github.com/auejin/vzzk-bot/wiki/%EC%9E%90%EB%8F%99-%EC%9E%90%EB%A7%89-%E2%80%90-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9D%8C%EC%84%B1-%EC%9D%B8%EC%8B%9D-%EC%9E%90%EB%A7%89-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)
 - [도네이션 목표 (후원 진행률)](https://github.com/auejin/vzzk-bot/wiki/%EB%8F%84%EB%84%A4%EC%9D%B4%EC%85%98-%EB%AA%A9%ED%91%9C-%E2%80%90-%ED%9B%84%EC%9B%90-%EB%AA%A9%ED%91%9C-%EC%A7%84%ED%96%89%EB%A5%A0-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)
 - [방송 오버레이 (통합 가이드)](https://github.com/auejin/vzzk-bot/wiki/%EB%B0%A9%EC%86%A1-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)
+- [VZZK Sync](https://github.com/auejin/vzzk-bot/wiki/VZZK-Sync)
 
 ### 기타
 
