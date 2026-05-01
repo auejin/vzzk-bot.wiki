@@ -32,10 +32,10 @@ VZZK의 기능들은 단순한 편의 도구를 넘어, 시청자가 치즈 후�
 ## 다운로드 및 설치
 
 사용하시는 운영체제에 맞는 파일을 다운로드하여 실행하세요.
-- [윈도우 VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Windows.zip)
+- [윈도우 VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Windows.msi)
 - [맥OS (Apple Silicon) VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Mac_arm64.tar.gz)
 - [맥OS (Intel) VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Mac_x64.tar.gz)
-- [리눅스 VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Ubuntu.tar.gz)
+- [리눅스 VZZK 다운로드](https://storage.googleapis.com/vzzk/release/Vzzk_Ubuntu.AppImage)
 
 ---
 
