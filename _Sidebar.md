@@ -10,12 +10,12 @@
 - [룰렛](https://github.com/auejin/vzzk-bot/wiki/%EB%A3%B0%EB%A0%9B)
 - [시청자 추첨](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8)
 
-### 채팅 봇
+### 채팅·후원 자동 반응
 
-- [노래 신청 봇 (방송 음악 추천)](https://github.com/auejin/vzzk-bot/wiki/SR%EB%B4%87-%E2%80%90-%EB%B0%A9%EC%86%A1-%EC%9D%8C%EC%95%85-%EC%B6%94%EC%B2%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)
+- [노래 신청 (방송 음악)](https://github.com/auejin/vzzk-bot/wiki/%EB%85%B8%EB%9E%98-%EC%8B%A0%EC%B2%AD-%E2%80%90-%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%8B%A0%EC%B2%AD%EA%B3%A1%EC%9C%BC%EB%A1%9C-%EC%B1%84%EC%9A%B0%EB%8A%94-%EB%B0%A9%EC%86%A1-%EC%9D%8C%EC%95%85)
   - [노래책 (시청자 대기열)](https://github.com/auejin/vzzk-bot/wiki/%EB%85%B8%EB%9E%98%EC%B1%85-%E2%80%90-%EC%8B%9C%EC%B2%AD%EC%9E%90%EC%99%80-%ED%95%A8%EA%BB%98-%EC%93%B0%EB%8A%94-%EB%85%B8%EB%9E%98-%EC%8B%A0%EC%B2%AD-%EB%8C%80%EA%B8%B0%EC%97%B4)
-- [자동 응답 봇 (명령어 답변 챗봇)](https://github.com/auejin/vzzk-bot/wiki/%EC%9E%90%EB%8F%99-%EC%9D%91%EB%8B%B5-%EB%B4%87-%E2%80%90-%EB%AA%85%EB%A0%B9%EC%96%B4-%EA%B8%B0%EB%B0%98%EC%9D%98-%EC%9E%90%EB%8F%99-%EC%9E%85%EB%A0%A5-%EC%B1%97%EB%B4%87)
-- [채팅 읽기 봇 (TTS 봇)](https://github.com/auejin/vzzk-bot/wiki/%EC%B1%84%ED%8C%85-%EC%9D%BD%EA%B8%B0-%EB%B4%87-%E2%80%90-%EC%B9%98%EC%A7%80%EC%A7%81-%EC%B1%84%ED%8C%85%EC%9D%84-%EC%9D%BD%EC%96%B4%EC%A3%BC%EB%8A%94-TTS-%EB%B4%87)
+- [자동 응답 (명령어 자동 답변)](https://github.com/auejin/vzzk-bot/wiki/%EC%9E%90%EB%8F%99-%EC%9D%91%EB%8B%B5-%E2%80%90-%EC%A0%95%ED%95%B4-%EB%91%94-%EB%8B%A8%EC%96%B4%EC%97%90-%EB%8B%B5%ED%95%98%EB%8A%94-%EC%9E%90%EB%8F%99-%EC%B1%84%ED%8C%85)
+- [채팅 읽기](https://github.com/auejin/vzzk-bot/wiki/%EC%B1%84%ED%8C%85-%EC%9D%BD%EA%B8%B0-%E2%80%90-%EC%B1%84%ED%8C%85%EA%B3%BC-%ED%9B%84%EC%9B%90-%EB%A9%94%EC%8B%9C%EC%A7%80%EB%A5%BC-%EC%9D%BD%EC%96%B4-%EC%A3%BC%EB%8A%94-TTS)
 - [TITS (던지기 리액션)](https://github.com/auejin/vzzk-bot/wiki/TITS-%E2%80%90-%EB%B2%84%ED%8A%9C%EB%B2%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%BC%EA%B1%B4-%EB%8D%98%EC%A7%80%EA%B8%B0-%EB%A6%AC%EC%95%A1%EC%85%98-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)
 
 ### 오버레이 기능
