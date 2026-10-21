@@ -20,6 +20,8 @@ VZZK이 내 방송의 채팅과 후원(치즈)을 읽어 오려면, 스트리머
   [투표](https://github.com/auejin/vzzk-bot/wiki/%ED%88%AC%ED%91%9C), [룰렛](https://github.com/auejin/vzzk-bot/wiki/%EB%A3%B0%EB%A0%9B), [시청자 추첨](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8)을 켜고 시청자와 함께 콘텐츠를 만들어 가세요.
 - **방송 오디오를 풍성하게 만들고 싶다면?**
   [노래 신청](https://github.com/auejin/vzzk-bot/wiki/%EB%85%B8%EB%9E%98-%EC%8B%A0%EC%B2%AD-%E2%80%90-%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%8B%A0%EC%B2%AD%EA%B3%A1%EC%9C%BC%EB%A1%9C-%EC%B1%84%EC%9A%B0%EB%8A%94-%EB%B0%A9%EC%86%A1-%EC%9D%8C%EC%95%85)을 켜면 시청자가 신청한 배경 음악으로 방송을 채울 수 있습니다. [채팅 읽기](https://github.com/auejin/vzzk-bot/wiki/%EC%B1%84%ED%8C%85-%EC%9D%BD%EA%B8%B0-%E2%80%90-%EC%B1%84%ED%8C%85%EA%B3%BC-%ED%9B%84%EC%9B%90-%EB%A9%94%EC%8B%9C%EC%A7%80%EB%A5%BC-%EC%9D%BD%EC%96%B4-%EC%A3%BC%EB%8A%94-TTS)를 켜면 모든 채팅을 음성으로 들을 수 있습니다.
+- **버튜버로 방송한다면?**
+  [아바타 리액션](https://github.com/auejin/vzzk-bot/wiki/%EC%95%84%EB%B0%94%ED%83%80-%EB%A6%AC%EC%95%A1%EC%85%98)을 켜면 시청자가 채팅이나 후원으로 VTube Studio 아바타에게 물건을 던지거나, 머리를 쓰다듬거나, 뿅망치로 머리를 콩 때릴 수 있습니다.
 - **후원(치즈) 리액션이 필요하다면?**
   [TITS (물건 던지기)](https://github.com/auejin/vzzk-bot/wiki/TITS-%E2%80%90-%EB%B2%84%ED%8A%9C%EB%B2%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%BC%EA%B1%B4-%EB%8D%98%EC%A7%80%EA%B8%B0-%EB%A6%AC%EC%95%A1%EC%85%98-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)나 [도네이션 목표](https://github.com/auejin/vzzk-bot/wiki/%EB%8F%84%EB%84%A4%EC%9D%B4%EC%85%98-%EB%AA%A9%ED%91%9C-%E2%80%90-%ED%9B%84%EC%9B%90-%EB%AA%A9%ED%91%9C-%EC%A7%84%ED%96%89%EB%A5%A0-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4)를 사용해 후원하는 재미를 더할 수 있습니다.
 - **매일 오는 시청자를 챙기고 싶다면?**

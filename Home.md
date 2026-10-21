@@ -19,6 +19,7 @@ VZZK을 사용하면 시청자는 방송을 보기만 하는 데 그치지 않�
 - [**투표**](https://github.com/auejin/vzzk-bot/wiki/%ED%88%AC%ED%91%9C) & [**룰렛**](https://github.com/auejin/vzzk-bot/wiki/%EB%A3%B0%EB%A0%9B): 다음 게임의 벌칙이나 오늘의 메뉴를 시청자와 함께 정하는 소통 콘텐츠에 활용해 보세요.
 - [**시청자 추첨**](https://github.com/auejin/vzzk-bot/wiki/%EC%8B%9C%EC%B2%AD%EC%9E%90-%EC%B6%94%EC%B2%A8): 퀴즈 정답자 가운데 당첨자를 뽑거나, 팬 서비스로 여는 시청자 참여 이벤트를 공정하게 진행할 수 있습니다.
 - [**자동 응답 & 출석체크**](https://github.com/auejin/vzzk-bot/wiki/%EC%9E%90%EB%8F%99-%EC%9D%91%EB%8B%B5-%E2%80%90-%EC%A0%95%ED%95%B4-%EB%91%94-%EB%8B%A8%EC%96%B4%EC%97%90-%EB%8B%B5%ED%95%98%EB%8A%94-%EC%9E%90%EB%8F%99-%EC%B1%84%ED%8C%85): 시청자가 `출석` 같은 명령어를 입력하면 정해 둔 답변을 자동으로 보냅니다. 처음부터 들어 있는 `출석` 명령어는 **하루 한 번만 응답**이 켜져 있어 시청자가 매일 출석 도장을 찍을 수 있고, 답변에 누적 출석일과 연속 출석일을 함께 보여 줍니다.
+- [**아바타 리액션**](https://github.com/auejin/vzzk-bot/wiki/%EC%95%84%EB%B0%94%ED%83%80-%EB%A6%AC%EC%95%A1%EC%85%98): 버튜버라면 시청자가 채팅이나 후원으로 VTube Studio 아바타에게 물건을 던지거나, 머리를 쓰다듬거나, 뿅망치로 머리를 콩 때리게 할 수 있습니다. 다른 프로그램을 설치하지 않아도 VZZK이 VTube Studio에 바로 연결합니다.
 - [**TITS (던지기 리액션)**](https://github.com/auejin/vzzk-bot/wiki/TITS-%E2%80%90-%EB%B2%84%ED%8A%9C%EB%B2%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%AC%BC%EA%B1%B4-%EB%8D%98%EC%A7%80%EA%B8%B0-%EB%A6%AC%EC%95%A1%EC%85%98-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8): 버튜버라면 시청자가 화면 속 아바타에게 뿅망치를 던지게 해서 역동적인 리액션을 연출할 수 있습니다.
 
 ### 방송 오디오와 시각 효과의 자동화
