@@ -1,6 +1,6 @@
 안녕하세요. VZZK(브이찍)을 찾아 주셔서 감사합니다.
 
-<img src="https://i.imgur.com/25zrhS8.png" width="75" height="75"> <br/>
+<img src="https://vzzk-api.uxerham.com/brand/vzzk-loader.svg" height="75"> <br/>
 
 ## VZZK(브이찍)은 어떤 도구인가요?
 
