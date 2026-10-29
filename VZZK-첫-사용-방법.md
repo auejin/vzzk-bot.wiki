@@ -12,6 +12,9 @@ VZZK이 내 방송의 채팅과 후원(치즈)을 읽어 오려면, 스트리머
 > [!NOTE]
 > 매니저 계정이 아니라 실제로 방송을 진행하는 스트리머 본인의 계정으로 로그인해야 VZZK이 정상적으로 연동됩니다.
 
+> [!TIP]
+> **투컴 방송이라면** VZZK은 OBS가 설치된 송출컴에 설치합니다. 게임컴에서 후원 내역을 보려면 [VZZK 프롬프터](https://github.com/auejin/vzzk-bot/wiki/VZZK-%ED%94%84%EB%A1%AC%ED%94%84%ED%84%B0-%E2%80%90-%EC%9B%B9-%EA%B8%B0%EB%B0%98-%EB%B0%A9%EC%86%A1-%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C)를, 투표·룰렛 같은 오버레이를 보려면 [VZZK Sync](https://github.com/auejin/vzzk-bot/wiki/VZZK-Sync-%E2%80%90-%EC%9B%90%EA%B2%A9-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)를 켜고 게임컴 브라우저에서 주소를 엽니다. 게임컴에는 아무것도 설치하지 않습니다.
+
 ## 2. 나만의 방송 스타일에 맞게 기능 고르기
 
 로그인을 마치면 VZZK 콘솔 화면에서 VZZK의 전체 기능 목록을 볼 수 있습니다. 그중에서 내 방송 스타일에 맞는 기능만 골라 사용해 보세요.
